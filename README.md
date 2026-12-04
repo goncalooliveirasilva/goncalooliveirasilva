@@ -22,11 +22,11 @@
 <table align="center">
   <tr>
     <td align="center"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=python,java,js,html,css" alt="Python, Java, JavaScript, HTML, CSS" /></td>
+    <td><img src="https://skillicons.dev/icons?i=python,java,js" alt="Python, Java, JavaScript" /></td>
   </tr>
   <tr>
     <td align="center"><b>Frameworks</b></td>
-    <td><img src="https://skillicons.dev/icons?i=fastapi,spring,nodejs,express,react,threejs,sklearn" alt="FastAPI, Spring Boot, Node.js, Express, React, Three.js, scikit-learn" /></td>
+    <td><img src="https://skillicons.dev/icons?i=fastapi,spring,nodejs,express,sklearn" alt="FastAPI, Spring Boot, Node.js, Express, scikit-learn" /></td>
   </tr>
   <tr>
     <td align="center"><b>Data</b></td>
