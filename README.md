@@ -1,6 +1,6 @@
 <!-- HEADER -->
 <p align="center">
-  <img src="./pool.svg" alt="Hi, I'm Gonçalo: a swimmer doing laps while the crowd cheers" width="100%" />
+  <img src="./pool-azulejo.svg" alt="Hi, I'm Gonçalo: a swimmer doing laps while the crowd cheers" width="100%" />
 </p>
 
 <br/>
